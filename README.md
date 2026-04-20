@@ -1,15 +1,15 @@
-# 📦 Logistics Performance Analysis
+# Logistics Performance Analysis
 
 <img width="1024" height="715" alt="Image" src="https://github.com/user-attachments/assets/dd212da9-78b0-47b4-8483-1cb69ea1ad22" />
 
-## 📊 Project Overview
+## Project Overview
 This project analyzes logistics delivery performance using operational factors such as weather conditions, distance, and package weight. The objective is to identify key drivers influencing delivery outcomes and develop a predictive model to support operational decision-making.
 
 This analysis demonstrates how data analytics can be applied to improve logistics efficiency and delivery performance.
 
 ---
 
-## 🎯 Objectives
+## Objectives
 - Analyze factors affecting delivery performance
 - Identify key variables influencing delivery outcomes
 - Build a regression model to predict delivery status
@@ -18,7 +18,7 @@ This analysis demonstrates how data analytics can be applied to improve logistic
 
 ---
 
-## 📁 Dataset Description
+## Dataset Description
 The dataset includes the following variables:
 
 - Weather Condition (Cold, Hot, Foggy, Stormy, Rainy)
@@ -30,7 +30,7 @@ Weather conditions were encoded into dummy variables for regression analysis.
 
 ---
 
-## 🛠 Tools Used
+## Tools Used
 - Microsoft Excel
 - Data Cleaning and Preparation
 - Multiple Regression Analysis
@@ -38,7 +38,7 @@ Weather conditions were encoded into dummy variables for regression analysis.
 
 ---
 
-## 📈 Analysis Performed
+## Analysis Performed
 - Data cleaning and preprocessing
 - Dummy variable creation for weather conditions
 - Multiple regression analysis
@@ -47,7 +47,7 @@ Weather conditions were encoded into dummy variables for regression analysis.
 
 ---
 
-## 🔍 Key Findings
+## Key Findings
 - Distance significantly impacts delivery performance
 - Weather conditions influence delivery outcomes
 - Package weight moderately affects delivery efficiency
@@ -55,12 +55,12 @@ Weather conditions were encoded into dummy variables for regression analysis.
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 The regression model was developed using operational variables to predict delivery outcomes. The comparison between actual and predicted values demonstrates the effectiveness of the model.
 
 ---
 
-## 💡 Business Recommendations
+## Business Recommendations
 - Improve planning for long-distance deliveries
 - Implement weather-based delivery planning
 - Optimize handling for heavier packages
@@ -68,7 +68,7 @@ The regression model was developed using operational variables to predict delive
 
 ---
 
-## 🚀 Project Value
+## Project Value
 This project demonstrates:
 - Data-driven decision making
 - Predictive analytics application
@@ -77,9 +77,7 @@ This project demonstrates:
 
 ---
 
-## 👤 Author
-**Moses Arubuola**  
+## Author
+Moses Arubuola  
 Finance Officer | Data Analytics Enthusiast  
 Interested in Business Analytics, Financial Analysis, and Operational Performance Optimization
-
----
